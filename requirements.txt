@@ -1,3 +1,5 @@
 classiq
 
 jupyter
+
+./ci_probe
